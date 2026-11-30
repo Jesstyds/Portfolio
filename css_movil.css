@@ -1,0 +1,312 @@
+	/* MÓVIL */
+
+html {
+	scroll-padding-top: 14vh;
+}
+
+h1 {
+	font-size: 30px;
+}
+
+p {
+	font-size: 16px;
+}
+
+.grid_gallery h3,
+.figura_hover h3 {
+	font-size: 18px;
+}
+
+	/* PORTADA */
+
+#banner {
+	height: 70vh;
+}
+
+.logo {
+	top: 35%;
+	left: 50%;
+	right: auto;
+	width: 80vw;
+	transform: translate(-50%, -50%);
+}
+
+	/* MENÚ MÓVIL */
+
+.menu {
+	height: auto;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: center;
+	align-items: center;
+	gap: 2.5vw;
+	padding: 10px 3vw;
+}
+
+.menu > li {
+	flex: 0 1 auto;
+	min-width: 0;
+}
+
+.icon {
+	height: 28px;
+	margin-right: 0;
+}
+
+.botones {
+	margin-left: 0;
+	padding: 4px 3vw;
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+@media (max-width: 379px) {
+
+	.menu {
+		flex-wrap: wrap;
+		gap: 10px 2vw;
+	}
+
+	.menu > li:first-child {
+		flex: 0 0 100%;
+		display: flex;
+		justify-content: center;
+	}
+
+	.botones {
+		font-size: 12px;
+		padding: 4px 2.5vw;
+	}
+}
+
+	/* SOBRE MÍ */
+
+#sobre-mi,
+#proyectos {
+	height: auto;
+}
+
+#sobre-mi {
+	flex-direction: column;
+	align-items: center;
+	background-position: right center;
+	margin: 2.5vh 2.5%;
+	padding: 4vh 0;
+	border-radius: 30px;
+}
+
+.About_me {
+	display: block;
+	width: 65%;
+	max-width: 280px;
+	height: auto;
+	margin: 4vh auto 0;
+}
+
+.texto_sobre_mi {
+	margin: 3vh 6% 4vh;
+	text-align: center;
+}
+
+hr {
+	margin: 1.5rem 0;
+}
+
+	/* PROYECTOS - GALERÍAS */
+
+.grid_gallery {
+	flex-direction: column;
+	height: auto;
+	margin: 2.5vh 2.5%;
+	padding: 4vh 0;
+	border-radius: 30px;
+}
+
+.grid_gallery .grid {
+	flex-direction: column;
+	flex-wrap: nowrap;
+	align-items: center;
+	padding: 0 6vw;
+}
+
+.grid_gallery figure,
+.mawile figure {
+	width: 100%;
+	margin: 0 0 4vh;
+}
+
+.grid_gallery img {
+	width: 100%;
+	height: auto;
+}
+
+.grid_gallery figcaption,
+.figura_hover figcaption {
+	opacity: 1;
+}
+
+	/* MEGA MAWILE */
+
+.mawile .columna_mawile,
+.mawile .texto_mawile {
+	flex: none;
+	width: 100%;
+	margin-right: 0;
+}
+
+.mawile .columna_mawile figure {
+	width: 100%;
+}
+
+	/* HOJA DE PERSONAJES */
+
+.model_sheet {
+	flex-direction: column;
+	align-items: center;
+	gap: 3vh;
+	margin: 0 6vw;
+}
+
+.model_sheet img {
+	width: 100%;
+}
+
+	/* PROYECTO TYPHON */
+
+.typhon {
+	flex-direction: column;
+	height: auto;
+	padding: 6vh 0;
+}
+
+.typhon_texto {
+	width: 88%;
+	margin: 0 6%;
+}
+
+.typhon_figura {
+	width: 90%;
+	margin: 4vh auto 0;
+}
+
+.gif_typhon {
+	width: 100%;
+	height: auto;
+}
+
+	/* PROYECTOS 3D - IMÁGENES */
+
+.imagenes_3d {
+	flex-direction: column;
+	flex-wrap: nowrap;
+	width: 90%;
+	margin: 5vh auto 0;
+}
+
+.imagenes_3d figure {
+	margin: 0 0 3vh;
+}
+
+.imagen_principal_3d,
+.imagen_secundaria_3d {
+	width: 100%;
+}
+
+	/* PROYECTOS 3D - VÍDEO */
+
+.video_marco {
+	width: 92%;
+	margin: 5vh auto 0;
+	padding: 3vh 0;
+	border-radius: 30px;
+}
+
+.video_youtube {
+	width: 90%;
+	margin: 0 auto;
+}
+
+	/* PROYECTOS 3D - GIFS */
+
+.gif_fila {
+	flex-direction: column;
+	align-items: center;
+	width: 92%;
+	margin: 5vh auto 0;
+}
+
+.gif_fila figure {
+	width: 90%;
+	margin: 0 0 3vh;
+}
+
+.gif_fila.izquierda figure:first-child {
+	margin-right: 0;
+}
+
+.gif_desfasado {
+	width: 100%;
+	height: auto;
+}
+
+.texto_fila {
+	width: 90%;
+	margin: 2vh auto 0;
+}
+
+	/* PROYECTOS 3D - KIT */
+
+.kit_fila {
+	flex-direction: column;
+	align-items: center;
+	gap: 3vh;
+	width: 92%;
+	margin: 5vh auto 0;
+}
+
+.kit_figura,
+.kit_video {
+	width: 100%;
+	margin: 0;
+}
+
+	/* CONTACTO */
+
+#contacto {
+	padding: 8vh 6% 0;
+}
+
+#contacto h1 {
+	margin-bottom: 0;
+}
+
+.datos {
+	display: flex;
+	flex-direction: column;
+	gap: 2vh;
+	margin-bottom: 4vh;
+}
+
+.bloque_contacto,
+.bloque_mensaje {
+	width: 100%;
+}
+
+input[type="text"] {
+	font-size: 16px;
+}
+
+	/* FOOTER */
+
+.copyright {
+	height: auto;
+	padding: 5vh 0;
+}
+
+.copyright img {
+	height: 38px;
+}
+
+.copyright div a {
+	margin: 0 2vw;
+}

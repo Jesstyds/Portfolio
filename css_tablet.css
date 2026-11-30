@@ -1,0 +1,255 @@
+	/* TABLET */
+
+h1 {
+	font-size: 36px;
+}
+
+p {
+	font-size: 18px;
+}
+
+	/* PORTADA */
+
+#banner {
+	height: 90vh;
+}
+
+.logo {
+	top: 30%;
+	right: 4%;
+	width: 42vw;
+	max-width: 480px;
+}
+
+	/* MENÚ */
+
+.menu {
+	height: auto;
+	padding: 14px 3vw;
+}
+
+.icon {
+	margin-right: 3vw;
+}
+
+.botones {
+	margin-left: 3vw;
+	padding: 5px 3vw;
+}
+
+	/* SOBRE MÍ */
+
+#sobre-mi {
+	height: auto;
+	min-height: 80vh;
+	align-items: center;
+	padding: 6vh 4vw;
+	box-sizing: border-box;
+}
+
+#proyectos {
+	height: auto;
+}
+
+.About_me {
+	display: block;
+	height: 62vh;
+	width: auto;
+	max-width: 42vw;
+	object-fit: contain;
+	margin: 0 3vw;
+}
+
+.texto_sobre_mi {
+	flex: 1 1 0;
+	min-width: 0;
+	margin-top: 0;
+	margin-right: 6%;
+	padding-right: 4%;
+}
+
+.texto_sobre_mi .apps {
+	display: flex;
+	flex-wrap: nowrap;
+	justify-content: center;
+	align-items: center;
+	gap: 2.5vw;
+	width: 100%;
+	margin: 3vh 0 2vh;
+}
+
+.texto_sobre_mi .apps img {
+	flex: 0 1 45px;
+	width: 45px;
+	max-width: 100%;
+	min-width: 0;
+	height: auto;
+	aspect-ratio: 1 / 1;
+	object-fit: contain;
+}
+
+	/* GALERÍAS */
+
+.noris,
+.hunter_abyss,
+.farmia {
+	height: auto;
+	padding: 4vh 0;
+}
+
+.noris .grid,
+.hunter_abyss .grid,
+.farmia .grid {
+	flex-wrap: wrap;
+	justify-content: center;
+	padding: 0 4vw;
+}
+
+.noris figure,
+.hunter_abyss figure,
+.farmia figure {
+	width: 46%;
+	margin: 0 2% 3vh;
+}
+
+.noris img,
+.hunter_abyss img,
+.farmia img {
+	width: 100%;
+	height: auto;
+}
+
+	/* MEGA MAWILE */
+
+.mawile {
+	height: auto;
+	min-height: 0;
+	padding: 4vh 0;
+}
+
+.mawile .grid {
+	flex-wrap: nowrap;
+	align-items: center;
+	padding: 0 4vw;
+}
+
+.mawile .columna_mawile {
+	flex: 0 0 52%;
+	width: 52%;
+	margin-right: 4vw;
+}
+
+.mawile .texto_mawile {
+	flex: 0 0 38%;
+	width: 38%;
+	margin: 0;
+	align-self: center;
+}
+
+	/* PROYECTO - TYPHON */
+
+.typhon {
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	height: auto;
+	min-height: 70vh;
+	padding: 8vh 6vw;
+	box-sizing: border-box;
+}
+
+.typhon_texto {
+	width: 44%;
+	margin: 0;
+}
+
+.typhon_figura {
+	width: auto;
+	margin: 0;
+}
+
+.gif_typhon {
+	display: block;
+	height: 60vh;
+	width: auto;
+}
+
+	/* PROYECTOS 3D - IMÁGENES */
+
+.imagenes_3d {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	justify-content: space-between;
+	width: 92%;
+	margin: 6vh auto 0;
+}
+
+.imagenes_3d figure {
+	margin: 0;
+}
+
+.imagen_principal_3d,
+.imagen_secundaria_3d {
+	width: 31%;
+}
+
+	/* PROYECTOS 3D - VÍDEO */
+
+.video_marco {
+	width: 92%;
+	margin: 6vh auto 0;
+}
+
+.video_youtube {
+	width: 86%;
+	margin: 0 auto;
+}
+
+	/* PROYECTOS 3D - GIFS */
+
+.gif_fila {
+	align-items: center;
+	width: 92%;
+	margin: 6vh auto 0;
+}
+
+.gif_desfasado {
+	height: 38vh;
+	width: auto;
+}
+
+.texto_fila {
+	width: 40%;
+	margin: 0 3%;
+}
+
+	/* PROYECTOS 3D - KIT */
+
+.kit_fila {
+	flex-wrap: wrap;
+	gap: 3vh 4%;
+	width: 92%;
+	margin: 6vh auto 0;
+}
+
+.kit_figura,
+.kit_video {
+	width: 48%;
+	margin: 0;
+}
+
+	/* FOOTER */
+
+#contacto {
+	padding: 8vh 8% 0;
+}
+
+.copyright {
+	height: auto;
+	padding: 6vh 0;
+}
+
+.copyright img {
+	height: 40px;
+}
